@@ -4,7 +4,7 @@ The skies are lonely.
 I stretched my wings and glide above the pale desert. The air up there is always cooler, aided by the wind streaming across my skin and feathers. Feels like nothing can touch me.
 I could stay there forever.
 "Grian!"
-And there was the ever-present reason he couldn't.
+yet there was the ever-present reason he couldn't.
 He glanced down toward his home, his and Scar's home, and tucked his wings to swoop down toward him. 
 "Grian there you are! i've been looking all over! Listen, i may have set Joel's base on fire and he may be out for revenge, and-"
 "Scar, if you're going to set a fire you need to take someone out with it. There's no use making enemies!" Grian's tone was teasing, but Scar was red, they both knew one wrong move meant the end. 
