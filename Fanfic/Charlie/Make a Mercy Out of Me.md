@@ -1,24 +1,33 @@
 The skies are safe.
+
 They were always safer than the shifting dunes below, here, I can see everything. I don't have to worry about ambushes or cactus walls or protecting Scar from everyone and himself.
+
 The skies are lonely.
-I stretched my wings and glide above the pale desert. The air up there is always cooler, aided by the wind streaming across my skin and feathers. Feels like nothing can touch me.
+
+I stretch my wings and glide above the pale desert. The air up there is always cooler, aided by the wind streaming across my skin and feathers. Feels like nothing can touch me.
+
 I could stay there forever.
+
 "Grian!"
-yet there was the ever-present reason he couldn't.
-He glanced down toward his home, his and Scar's home, and tucked his wings to swoop down toward him. 
+
+but there is the ever-present reason I can't.
+
+I glance down towards my base, mine and Scar's base, and tuck my wings to swoop down toward him.
+
 "Grian there you are! i've been looking all over! Listen, i may have set Joel's base on fire and he may be out for revenge, and-"
-"Scar, if you're going to set a fire you need to take someone out with it. There's no use making enemies!" Grian's tone was teasing, but Scar was red, they both knew one wrong move meant the end. 
-"I know! I tried! but he had fire resistance and came at me with an axe! I'm lucky to be back here in one piece!" 
-*you're lucky to be back here at all* "Well what's the game plan?" "that's what i was going to ask you!"
-"Gods, Scar. *You're* supposed to be telling *me* what to do, Life indebtment and all," grian said, moving to enter their shared home. *was it a home? what makes a home in a killing game? can you have a home in a killing game?* "come back to me when you've got a request, one that isn't *make me a plan*." i shut the door behind me to make a point but Scar, ever-persistent, opens it back up, face plastered with a grin that never seemed to leave. "but isn't that still a request?" he asks genuinely, and i hate that, how genuine he is. all the time. "i'm not *allowed* to hurt people, Scar, not even in theory. I can only take direct orders. I'm not like you," I cut myself off before I can finish the sentiment *I'm not red.*
-If scar knows what i'm getting at he doesn't show it, just pouts at me with his pretty pale lips. I struggle to meet his crimson gaze. He doesn't grin all the time i suppose, he also *pouts.* before, i nearly found it endearing, every time he failed to sweet talk someone into giving him a new piece of their armor, every time i tried to shoot down his ridiculous ideas for monopolies or revenge, his pink lower lip would jut out and he'd look at me with his golden eyes. I never said no to those eyes. 
-I *have* to say no to these.
-I push more feeling into my voice, twisting it into something resembling authority and not fear. "No." "I didnt say anything." he says, feigning innocence, and it takes all i can not to raise my voice "does that mean you've finally listened?" "Nope, please help me make a plan?" *what plan is there but to hide or kill?* "No! Gods, why do you have to be so persistent? you're going to get us both killed one day and it certainly won't be my fault." it comes out louder than i intend, filled with frustration and untruth, i take a step back and look away. Scar's expression has shifted when i manage to look at him again, this time i can't read it, and it sparks my mind with all sorts of alarms. My wings brace to flee before i fully consider it, before i realise there's a roof above me. I can't go, anyway, joel is after him, and more than that, he's *red*. his fixated eyes remind me of that fact as he stares at me now, it almost seems like he's daring me to go. I've never felt more afraid in my life, afraid that i might.
-"you really think that?" The room goes blurry, and i still can't read scar's expression. "yes." i say, because it's easier than the truth. the words are quiet and unsure. scar takes a step forward and it takes effort not to flinch.
-"Fine then, keep acting like you hate me. I can't pretend anymore."
-i freeze. scar reaches out to touch my shoulder, and this time i do flinch. when i meet his gaze his eyes are soft. too soft. he tries again and this time i don't move. he doesn't do anything else for a while, just rests his hand on my shoulder and looks into my eyes. "Grian," he says simply, and i don't reply. he doesn't seem to care. "you don't hate me, do you?" he's closer now, if i really wanted to, i could close the gap and give him every answer to that question without a word. If i really wanted to. if we were anywhere but here. i could hold him close and kick off the ground and take him away from everything that wants him dead, but that would include me some day, and what then? there are no happily ever afters in a game where winning involves killing those you hold dear some day, where your prince charming is one bad turn away from never coming back.
-a calloused palm on my face brings me back to the moment. Scar is pretty, even in gray. in any other world, i'd grab his collar and kiss him till the grin was back on his face. it looks like he may beat me to it. 
-i can't let him.
-my feet work before the rest of me, breaking away back to the door. it swings open without me thinking about it and i kick off as soon as i can see the sky above me. i hear scar yelling behind me, and i don't know when i started crying but i feel the tears wicked off my face as i gain speed toward the now burning warm sky.
-the skies are safe.
-they're safer than in the desert, than with Scar.
+
+"Scar, if you're going to set a fire you need to take someone out with it. There's no use making enemies!" I meant it as banter, but Scar is red, and we both know one wrong move could mean the end.
+
+"I know! I tried! but he had fire resistance and came at me with an axe! I'm lucky to be back here in one piece!"
+
+you're lucky to be back here at all "Well what's the game plan?"
+
+"That's what I was going to ask you!"
+
+"Gods, Scar. You're supposed to be telling me what to do, Life debt and all," I say, moving to enter our shared home. Was it a home? What makes a home in a killing game? Can you have a home in a killing game?
+
+"Come back to me when you've got a request, one that isn't make me a plan." I shut the door behind me to make a point but Scar, ever-persistent, opens it back up, face plastered with a grin that never seemed to leave.
+
+"But isn't that still a request?" he asks genuinely, and I hate that, how genuine he is. all the time.
+
+"I'm not allowed to hurt people, Scar, not even in theory. I can only take direct orders. I'm not like you," I cut myself off before I can finish the sentiment I'm not red.
